@@ -15,7 +15,7 @@ class MainModule {
     private let mainPresenter: MainPresenter
     private let mainDelegate: MainDelegate
     private let weatherTableAdapter: WeatherTableAdapter
-    private static let API_KEY = "0f3f4bc9aea43c795f75e7bb14c3f6fe"
+    private static let API_KEY = "YOUR_OPENWEATHERMAP_API_KEY"
     
     //Be careful in the order of the creation of instances
     init(mainView: MainView) {
